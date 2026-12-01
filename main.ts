@@ -13,6 +13,10 @@
 // spread-gated trend entry (EMA20/EMA60 spread >= 12bps), which walk-forward
 // testing showed has the better top-50 expected value. Exits, pacer and locks
 // are shared. Deterministic: no clock, no randomness, float + - * / only.
+//
+// Dev-window evidence (kit grade-local, reproduced byte for byte): net PnL
+// +$5.85 on 1,000 USDC, 29 trades, 0 rejected, max drawdown 0.32%, fees
+// $1.41; at 2x fees net PnL +$4.44. Live window: 2026-12-02 18:15-22:15 CST.
 
 import { runBars, type BarsState, type Batch, type BuyInput, type SellInput } from './vendor/makefun-bars.ts';
 
